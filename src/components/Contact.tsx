@@ -22,7 +22,7 @@ Message:
 Cordialement,`);
 
     // Use a single primary recipient for maximum compatibility with all email clients
-    window.location.href = `mailto:Allyson.belema@icloud.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:Jaellebelemamasaki13@gmail.com?subject=${subject}&body=${body}`;
   };
 
   const handleSubmit = async (e: FormEvent) => {
